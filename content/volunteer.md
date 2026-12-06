@@ -44,7 +44,7 @@ cards:
       review requiring roughly 1–3 hours per week and quieter periods in
       between. It's a great opportunity to grow project management skills while
       supporting open science.
-    url: "https://forms.gle/XeWcutoLzr54oDv27"
+    url: "https://docs.google.com/forms/d/e/1FAIpQLScRQHQ7NKVEAG3BKAphiUdVFvQ5nkez0IpyXBMZDzXjuBPloQ/viewform"
     cta: "Apply to be an editor"
   - modifier: "card--white"
     title: "Peer review triage"
@@ -62,7 +62,7 @@ cards:
       the Astropy website. It's a flexible, self-paced role requiring roughly
       1–4 hours per month and a great entry point if you want editorial
       experience without a heavy time commitment.
-    url: "https://forms.gle/XeWcutoLzr54oDv27"
+    url: "https://docs.google.com/forms/d/e/1FAIpQLScRQHQ7NKVEAG3BKAphiUdVFvQ5nkez0IpyXBMZDzXjuBPloQ/viewform"
     cta: "Apply to join our triage team"
   - modifier: "card--white"
     title: "Join our editor-in-chief team"
@@ -81,7 +81,7 @@ cards:
       leadership role sits at the heart of how pyOpenSci maintains quality and
       community standards, typically requiring 2–4 hours per week depending on
       submission volume.
-    url: "https://forms.gle/XeWcutoLzr54oDv27"
+    url: "https://docs.google.com/forms/d/e/1FAIpQLScRQHQ7NKVEAG3BKAphiUdVFvQ5nkez0IpyXBMZDzXjuBPloQ/viewform"
     cta: "Express interest"
   - modifier: "card--stipend"
     title: "Become a peer review lead"
@@ -99,7 +99,7 @@ cards:
       week. Some project management experience is helpful, and the role comes
       with a stipend every six months in recognition of the commitment it
       requires.
-    url: "https://forms.gle/XeWcutoLzr54oDv27"
+    url: "https://docs.google.com/forms/d/e/1FAIpQLScRQHQ7NKVEAG3BKAphiUdVFvQ5nkez0IpyXBMZDzXjuBPloQ/viewform"
     cta: "Express interest"
 translation_cards_align: center
 translation_cards:
